@@ -120,6 +120,7 @@ Install and configure EB CLI on macOS:
 
 ```
 brew install awsebcli
+pip install --upgrade awsebcli
 
 eb --version
 aws configure
