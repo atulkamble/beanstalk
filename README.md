@@ -89,7 +89,7 @@ Flask>=3.0,<4.0
 Create the ZIP:
 
 ```
-zip -r app.zip app.py requirements.txt
+zip -r app.zip app.py requirements.txt Procfile
 ```
 
 ### Step 5: Verify
